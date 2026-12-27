@@ -1,0 +1,19 @@
+# Godot generated data
+.godot/
+.import/
+exported/
+builds/
+
+# Local tools and backups
+.summer/
+*.bak
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+
+# Credentials and local settings
+.env
+.env.*
+*.keystore
+*.jks
